@@ -83,6 +83,7 @@ This repository is my curated collection of production-grade engineering wisdom 
 - [The Semantic Routing Moment](https://www.liuxunzhuo.com/semantic-routing/)
 - [Reasoning Jury: Multi-Model Consensus for Evaluating Reasoning Traces](https://arxiv.org/pdf/2608.12585)
 - [Language model harnesses are compositional generalizers](https://alexzhang13.github.io/blog/2026/harness/)
+- [Mastering LLM Evals](https://www.youtube.com/watch?v=6W92_t9FveA&list=PLEneLIDJFpcA)
 
 ## ⚙️ System Design & Distributed Systems
 - [GPU Optimization Workshop](https://github.com/mlops-discord/gpu-optimization-workshop?tab=readme-ov-file)
@@ -103,6 +104,7 @@ This repository is my curated collection of production-grade engineering wisdom 
 - [OpenDetect - Object Detection for production Python apps](https://github.com/saifkhichi96/opendetect)
 - [Coroutine-based concurrency library for Python](https://github.com/gevent/gevent)
 - [How to effectively debug when you no longer understand the code](https://copyconstruct.medium.com/how-to-effectively-debug-when-you-no-longer-understand-the-code-bd3dcb2c5f7b)
+- [Seeing like a software company](https://www.seangoedecke.com/seeing-like-a-software-company/)
 
 ## 🗄 Databases & Storage
 - [Awesome DB Design](https://github.com/sujeet-agrahari/awesome-database-design)
